@@ -171,7 +171,7 @@
 **Принимает POST JSON:**
 ```json
 {
-  "answer_ids": [1]  // или [1, 2, 3] для multiple choice
+  "answer_ids": [1]
 }
 ```
 
