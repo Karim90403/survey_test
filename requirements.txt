@@ -1,0 +1,35 @@
+# Django и основные зависимости
+Django>=4.2,<5.0
+psycopg2-binary>=2.9.0  # PostgreSQL adapter (рекомендуется для продакшена)
+
+# Кеширование
+redis>=4.5.0
+django-redis>=5.2.0
+
+# API (опционально, для REST API)
+djangorestframework>=3.14.0
+djangorestframework-simplejwt>=5.2.0  # JWT аутентификация
+
+# Производительность и мониторинг
+django-debug-toolbar>=4.0.0  # для разработки
+django-silk>=5.0.0  # профилирование запросов
+
+# Асинхронные задачи
+celery>=5.3.0
+django-celery-beat>=2.5.0  # периодические задачи
+
+# Утилиты
+python-dotenv>=1.0.0  # для .env файлов
+Pillow>=10.0.0  # для работы с изображениями (если нужно)
+
+# Тестирование
+pytest>=7.3.0
+pytest-django>=4.5.0
+factory-boy>=3.2.0  # для фабрик тестовых данных
+faker>=18.0.0  # для генерации фейковых данных
+
+# Код-стиль
+black>=23.0.0
+flake8>=6.0.0
+isort>=5.12.0
+
